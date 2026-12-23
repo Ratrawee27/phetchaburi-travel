@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อเรา - Phetchaburi Travel</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">Phetchaburi Travel</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">หน้าแรก</a></li>
+                <li><a href="about.html">เกี่ยวกับจังหวัด</a></li>
+                <li><a href="gallery.html">แกลเลอรี</a></li>
+                <li><a href="table.html">ข้อมูลท่องเที่ยว</a></li>
+                <li><a href="contact.html" class="active">ติดต่อเรา</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="page-banner">
+    <h1>ติดต่อเรา</h1>
+    <p>สอบถามข้อมูลและแสดงความคิดเห็น</p>
+</section>
+
+<main class="container">
+    <h2>แบบฟอร์มติดต่อ</h2>
+
+    <form id="contactForm">
+        <label for="name">ชื่อ-นามสกุล</label>
+        <input type="text" id="name" placeholder="กรอกชื่อ-นามสกุล" required>
+
+        <label for="email">อีเมล</label>
+        <input type="email" id="email" placeholder="example@gmail.com" required>
+
+        <label for="subject">หัวข้อ</label>
+        <input type="text" id="subject" placeholder="กรอกหัวข้อ" required>
+
+        <label for="message">ข้อความ</label>
+        <textarea id="message" rows="5" placeholder="กรอกข้อความ" required></textarea>
+
+        <button type="submit" class="btn">ส่งข้อมูล</button>
+
+        <p id="result" style="margin-top:15px; font-weight:bold;"></p>
+    </form>
+</main>
+
+<footer>
+    <p>© 2026 Phetchaburi Travel</p>
+    <p>เว็บไซต์แนะนำการท่องเที่ยวจังหวัดเพชรบุรี</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
